@@ -27,3 +27,10 @@ Las historias de usuario están en [`docs/historias-de-usuario.md`](docs/histori
 
 ## Flujo de trabajo
 Cada historia se desarrolla en una rama `feature/HU-0X-...`, se sube a GitHub y se integra a `main` mediante merge.
+
+## Ejemplo de uso
+```bash
+curl -X POST http://localhost:3000/entregas \
+  -H "Content-Type: application/json" \
+  -d '{"cliente":"Ana","direccion":"Cra 5 # 10-20","distancia_km":12}'
+```
